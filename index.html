@@ -142,6 +142,12 @@ h2{font-size:clamp(28px,4.4vw,44px);line-height:1.08}
 h3{font-size:19px;font-weight:600;margin:0}
 p{margin:0}
 .tc{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.revs figure{margin:0;padding:28px 24px 24px;border-radius:16px;background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;gap:18px;min-width:0}
+.revs figure::before{content:"“";font-family:var(--display);font-size:56px;line-height:.6;color:#7FA8FF;height:22px}
+.revs blockquote{margin:0;font-size:16px;line-height:1.6;flex:1}
+.revs figcaption{color:var(--muted);font-size:14px}
+@media (max-width:900px){.revs{grid-template-columns:1fr}}
 .sec-head{display:grid;gap:14px;margin-bottom:36px;max-width:720px}
 a{color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
@@ -589,6 +595,17 @@ section,header{scroll-margin-top:72px}
       <div><b>Праздники</b><span>Новый год, 8 Марта, День компании</span></div>
       <div><b>События</b><span>Анонсы корпоративов, итоги года, признание сотрудников</span></div>
       <div><b>Премии</b><span>Видео к заявке на конкурсы HR-бренда</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="in">
+    <div class="sec-head reveal"><span class="tc">Отзывы</span><h2>Что говорят заказчики</h2></div>
+    <div class="revs reveal">
+      <figure><blockquote>Очень довольна результатом! Видео получилось действительно классным: смотрится легко, визуал отличный, работа сделана по ТЗ с учетом референсов. Видно, что специалист вник в задачу и подошел ответственно. Спасибо за качественную работу!</blockquote><figcaption>Команда заказчика · праздничный ролик</figcaption></figure>
+      <figure><blockquote>Настя, очень понравилось, спасибо! Спасибо за скорость и спасибо за отдельные правки, которых изначально не было в ТЗ. Получилось празднично, для меня самое крутое, что видео передает эмоцию, которую для нас было очень важно передать.</blockquote><figcaption>Команда заказчика · праздничный ролик</figcaption></figure>
+      <figure><blockquote>Спасибо за классную работу! Получилось именно то, что я хотела: красочно, живо, интересно и вовлекает в историю на экране. Всё по ТЗ и референсам, очень довольна.</blockquote><figcaption>Команда заказчика · праздничный ролик</figcaption></figure>
     </div>
   </div>
 </section>
